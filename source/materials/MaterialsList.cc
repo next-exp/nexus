@@ -505,7 +505,7 @@ namespace materials {
 
       mat = new G4Material(name, 1.3*g/cm3, 3, kStateSolid);
       mat->AddElement(H, 12);
-      mat->AddElement(C, 18);
+      mat->AddElement(C, 19);
       mat->AddElement(O,  3);
     }
 
@@ -618,8 +618,8 @@ namespace materials {
       G4Element* C = nist->FindOrBuildElement("C");
 
       mat = new G4Material(name, 1*g/cm3, 2, kStateSolid);
-      mat->AddElement(H, 4);
-      mat->AddElement(C, 2);
+      mat->AddElement(H, 10);
+      mat->AddElement(C, 9);
     }
 
     return mat;
@@ -809,7 +809,7 @@ namespace materials {
       mat = new G4Material(name, 2.711*g/cm3, 3, kStateSolid);
       mat->AddElement(Ca, 1);
       mat->AddElement(C , 1);
-      mat->AddElement(O , 1);
+      mat->AddElement(O , 3);
     }
     return mat;
   }
